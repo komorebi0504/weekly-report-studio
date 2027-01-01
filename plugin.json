@@ -1,0 +1,33 @@
+{
+  "name": "weekly-report-studio",
+  "version": "0.1.1",
+  "description": "Draft weekly reports from selected sessions and notes, preview four templates and copy Markdown.",
+  "extensions": {
+    "pro.mira": {
+      "apiVersion": 1,
+      "displayName": "Weekly Report Studio",
+      "displayNameZh": "周报工坊",
+      "icon": "pro.mira/assets/icon.jpg",
+      "cover": "pro.mira/assets/cover.png",
+      "permissions": [
+        "session:read"
+      ],
+      "contributes": {
+        "apps": [
+          {
+            "id": "studio",
+            "title": "Weekly Report Studio",
+            "titleZh": "周报工坊",
+            "ui": "pro.mira/ui/studio.html",
+            "surfaces": [
+              "desktop",
+              "web"
+            ]
+          }
+        ]
+      },
+      "descriptionZh": "勾选会话、补充重点，用四种模板预览周报，复制 Markdown 或准备润色指令。",
+      "category": "productivity"
+    }
+  }
+}
